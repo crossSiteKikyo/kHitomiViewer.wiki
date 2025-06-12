@@ -35,4 +35,4 @@
 
 ### 데이터베이스 내보내기/불러오기 설정
 
-데이터베이스 내보내기/불러오기 버튼을 눌러 [데이터베이스 내보내기/불러오기 화면]() 으로 이동합니다.
+데이터베이스 내보내기/불러오기 버튼을 눌러 [데이터베이스 내보내기/불러오기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/db-export-import-screen) 으로 이동합니다.
