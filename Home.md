@@ -6,7 +6,7 @@ kHitomiView는 한국어 히토미 뷰어입니다.
 
 - [메인 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/main-page)
 
-- [만화 보기 화면]()
+- [만화 보기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/manga-view-page)
 
 - [설정 화면]()
 
