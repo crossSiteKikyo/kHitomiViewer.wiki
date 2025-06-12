@@ -6,6 +6,7 @@
 
 섬네일을 클릭하면 [만화 보기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/manga-view-page)으로 넘어갑니다.
 
+태그를 클릭하면 태그 검색이 됩니다.
 
 섬네일을 꾹 클릭하면 갤러리의 좋아요 상태를,
 
