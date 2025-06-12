@@ -24,4 +24,4 @@
 
 화면 하단에는 번호를 눌러 페이지를 이동하거나 숫자를 직접 입력해 페이지 이동이 가능합니다.
 
-톱니바퀴를 누르면 [설정 화면]()으로 넘어갑니다.
+톱니바퀴를 누르면 [설정 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/setting-screen)으로 넘어갑니다.
