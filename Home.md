@@ -10,6 +10,6 @@ kHitomiView는 한국어 히토미 뷰어입니다.
 
 - [설정 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/setting-screen)
 
-- [태그/갤러리 좋아요 관리 화면]()
+- [태그/갤러리 좋아요 관리 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/tag-or-gallery-setting-screen)
 
 - [데이터베이스 내보내기/불러오기 화면]()
