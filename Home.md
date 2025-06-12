@@ -1,0 +1,13 @@
+![Image](https://github.com/user-attachments/assets/0cf487cc-1f90-49cf-8a8a-e914c293848e)
+
+kHitomiView는 한국어 히토미 뷰어입니다.
+
+- [설치 & db 가져오기]()
+
+- [메인 화면]()
+
+- [설정 화면]()
+
+- [태그/갤러리 좋아요 관리 화면]()
+
+- [데이터베이스 내보내기/불러오기 화면]()
