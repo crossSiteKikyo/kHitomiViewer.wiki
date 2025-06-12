@@ -20,7 +20,7 @@
 
 ### 태그/갤러리 좋아요 세팅
 
-태그 좋아요 관리 또는 갤러리 좋아요 관리 버튼을 클릭해 [태그/갤러리 좋아요 관리 화면]()으로 갑니다.
+태그 좋아요 관리 또는 갤러리 좋아요 관리 버튼을 클릭해 [태그/갤러리 좋아요 관리 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/tag-or-gallery-setting-screen)으로 갑니다.
 ![tagGalleryLikeSetting](https://github.com/user-attachments/assets/112912c6-d6f9-4398-a1f8-10afa96c87be)
 
 ### 크롤링 세팅
