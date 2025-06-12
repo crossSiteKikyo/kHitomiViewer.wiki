@@ -4,7 +4,7 @@ kHitomiView는 한국어 히토미 뷰어입니다.
 
 - [설치 & db 가져오기](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/install_and_import_db)
 
-- [메인 화면]()
+- [메인 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/main-page)
 
 - [만화 보기 화면]()
 
