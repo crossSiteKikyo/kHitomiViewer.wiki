@@ -4,7 +4,7 @@
 
 ![메인화면1](https://github.com/user-attachments/assets/be14465c-7a95-4adb-a92a-77077094883d)
 
-섬네일을 클릭하면 [만화 보기 화면]()으로 넘어갑니다.
+섬네일을 클릭하면 [만화 보기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/manga-view-page)으로 넘어갑니다.
 
 
 섬네일을 꾹 클릭하면 갤러리의 좋아요 상태를,
