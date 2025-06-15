@@ -38,7 +38,7 @@
 
 ### 내보내기/불러오기 설정
 
-좋아요/싫어요 정보 내보내기/불러오기 버튼을 눌러 [좋아요/싫어요 정보 내보내기/불러오기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/db-export-import-screen) 으로 이동합니다.
+좋아요/싫어요 정보 내보내기/불러오기 버튼을 눌러 [좋아요/싫어요 정보 내보내기/불러오기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/export-import-screen) 으로 이동합니다.
 ![내보내기불러오기설정](https://github.com/user-attachments/assets/2a6a0c45-f5d4-4a27-8e12-78c0e04556eb)
 
 
