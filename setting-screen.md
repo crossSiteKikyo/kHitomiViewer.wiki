@@ -17,8 +17,10 @@
 
 ### ui 세팅
 
+보일 타입들을 선택합니다.
+
 한번에 로드할 갤러리 수를 정할 수 있습니다.
-![ui세팅](https://github.com/user-attachments/assets/e78c9715-dda8-48c2-a843-1155a37887cf)
+![ui세팅](https://github.com/user-attachments/assets/5f88ddb7-7a96-4ebe-b0d0-e17124a61bb7)
 
 좋아요 태그가 있는 갤러리만 보이기 또는 좋아요 갤러리만 보이기를 체크해 좋아하는 작품들만 볼 수 있습니다.
 
