@@ -6,4 +6,4 @@
 
 맨 아래 슬라이더로 페이지 이동 가능합니다.
 
-![만화보기화면](https://github.com/user-attachments/assets/5e072b57-a6fb-451e-9a1a-008d1b6a58d1)
+![만화보기화면](https://github.com/user-attachments/assets/a4e7823e-9e11-43bd-9841-f0364bba88c4)
