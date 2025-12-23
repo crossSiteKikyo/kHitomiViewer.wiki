@@ -4,4 +4,4 @@
 
 좋아요/싫어요 정보 불러오기: 파일 선택 후 db저장 버튼으로 json파일을 선택해 해당 좋아요/싫어요 정보를 db에 반영한다.
 
-![내보내기불러오기](https://github.com/user-attachments/assets/79b63c0c-dbd0-4784-8a1a-e58b7557cec6)
+![내보내기불러오기](https://github.com/user-attachments/assets/ffc7d51c-9675-4080-910c-1d451c09b741)
