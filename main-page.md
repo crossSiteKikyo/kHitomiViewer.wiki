@@ -2,7 +2,7 @@
 
 갤러리는 제목, 종류, 작가, 그룹, 시리즈, 섬네일 이미지 2개, 남자 태그, 여자 태그, 그 외 태그가 보여집니다. 
 
-![메인화면1](https://github.com/user-attachments/assets/be14465c-7a95-4adb-a92a-77077094883d)
+![메인화면1](https://github.com/user-attachments/assets/8a38b740-8bd2-4546-86d1-12538fd7c0f7)
 
 섬네일을 클릭하면 [만화 보기 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/manga-view-page)으로 넘어갑니다.
 
@@ -24,5 +24,7 @@
 ![좋아요ui](https://github.com/user-attachments/assets/ecc180dd-6766-4e94-b432-06e310159575)
 
 화면 하단에는 번호를 눌러 페이지를 이동하거나 숫자를 직접 입력해 페이지 이동이 가능합니다.
+
+화살표를 누르면 맨 위나 맨 아래로 이동합니다
 
 톱니바퀴를 누르면 [설정 화면](https://github.com/crossSiteKikyo/kHitomiViewer/wiki/setting-screen)으로 넘어갑니다.
